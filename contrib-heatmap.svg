@@ -53,7 +53,7 @@
 <rect class="cell" x="72" y="82" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.077s"><title>0 contributions on 2025-12-25</title></rect>
 <rect class="cell" x="72" y="96" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.088s"><title>0 contributions on 2025-12-26</title></rect>
 <rect class="cell" x="72" y="110" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.099s"><title>0 contributions on 2025-12-27</title></rect>
-<rect class="cell" x="86" y="26" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.044s"><title>7 contributions on 2025-12-28</title></rect>
+<rect class="cell" x="86" y="26" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.044s"><title>6 contributions on 2025-12-28</title></rect>
 <rect class="cell" x="86" y="40" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.055s"><title>0 contributions on 2025-12-29</title></rect>
 <rect class="cell" x="86" y="54" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.066s"><title>1 contribution on 2025-12-30</title></rect>
 <rect class="cell" x="86" y="68" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.077s"><title>0 contributions on 2025-12-31</title></rect>
@@ -389,8 +389,8 @@
 <rect class="cell" x="744" y="82" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.605s"><title>8 contributions on 2026-11-26</title></rect>
 <rect class="cell" x="744" y="96" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.616s"><title>8 contributions on 2026-11-27</title></rect>
 <rect class="cell" x="744" y="110" width="11" height="11" rx="2.5" ry="2.5" fill="#006d32" style="animation-delay:0.627s"><title>19 contributions on 2026-11-28</title></rect>
-<rect class="cell" x="758" y="26" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.572s"><title>4 contributions on 2026-11-29</title></rect>
-<rect class="cell" x="758" y="40" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.583s"></rect>
+<rect class="cell" x="758" y="26" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.572s"><title>6 contributions on 2026-11-29</title></rect>
+<rect class="cell" x="758" y="40" width="11" height="11" rx="2.5" ry="2.5" fill="#0e4429" style="animation-delay:0.583s"><title>1 contribution on 2026-11-30</title></rect>
 <rect class="cell" x="758" y="54" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.594s"></rect>
 <rect class="cell" x="758" y="68" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.605s"></rect>
 <rect class="cell" x="758" y="82" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" style="animation-delay:0.616s"></rect>
@@ -404,5 +404,5 @@
 <rect x="118" y="144" width="11" height="11" rx="2.5" ry="2.5" fill="#39d353" />
 <rect x="132" y="144" width="11" height="11" rx="2.5" ry="2.5" fill="#69f0a0" />
 <text class="footer" x="152" y="153">More</text>
-<text class="footer" x="30" y="177">824 contributions in the last year   ·   current streak 138d   ·   longest streak 138d   ·   best day 2026-11-15 (75)</text>
+<text class="footer" x="30" y="177">826 contributions in the last year   ·   current streak 139d   ·   longest streak 139d   ·   best day 2026-11-15 (75)</text>
 </svg>
