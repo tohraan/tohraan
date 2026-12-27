@@ -1,42 +1,7 @@
 {
   "username": "tohraan",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 5,
@@ -1854,20 +1819,25 @@
     },
     {
       "date": "2026-12-26",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
       "count": 1,
       "level": 1
     }
   ],
   "stats": {
     "total_contributions": 964,
-    "current_streak": 165,
-    "longest_streak": 165,
+    "current_streak": 166,
+    "longest_streak": 166,
     "best_day": {
       "date": "2026-11-15",
       "count": 75
     },
     "monthly_totals": {
-      "2025-12": 8,
+      "2025-12": 5,
       "2026-01": 52,
       "2026-02": 27,
       "2026-03": 24,
@@ -1879,7 +1849,7 @@
       "2026-09": 128,
       "2026-10": 129,
       "2026-11": 272,
-      "2026-12": 145
+      "2026-12": 148
     }
   }
 }
