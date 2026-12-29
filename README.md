@@ -335,11 +335,11 @@ The generator and the grid layout are in that repo's <code>tools/</code> folder.
 ### `$ tail -f activity.log`
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#909](https://github.com/yukinarit/pyserde/pull/909) in [yukinarit/pyserde](https://github.com/yukinarit/pyserde)
-2. ❗ Opened issue [#3](https://github.com/tohraan/pencilpad/issues/3) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
-3. ❗ Opened issue [#1](https://github.com/tohraan/pencilpad/issues/1) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
-4. ❗ Opened issue [#2](https://github.com/tohraan/pencilpad/issues/2) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
-5. ℹ️ Labeled issue [#3](https://github.com/tohraan/pencilpad/issues/3) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
+1. 🚀 Published release [0.2.0](https://github.com/tohraan/pencilpad/releases/tag/v0.2.0) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
+2. 🎉 Merged PR [#4](https://github.com/tohraan/pencilpad/pull/4) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
+3. 💪 Opened PR [#4](https://github.com/tohraan/pencilpad/pull/4) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
+4. 💪 Opened PR [#909](https://github.com/yukinarit/pyserde/pull/909) in [yukinarit/pyserde](https://github.com/yukinarit/pyserde)
+5. ❗ Opened issue [#3](https://github.com/tohraan/pencilpad/issues/3) in [tohraan/pencilpad](https://github.com/tohraan/pencilpad)
 <!--END_SECTION:activity-->
 
 <div align="center">
